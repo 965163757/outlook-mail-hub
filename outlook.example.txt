@@ -1,0 +1,3 @@
+# Format: email----password----client_id----refresh_token
+# Copy this file to outlook.txt and fill in your own OAuth2 accounts.
+alice.demo@outlook.com----demo_password_placeholder----9e5f94bc-e8a4-4e73-b8be-63364c29d753----M.C000_EXAMPLE_REFRESH_TOKEN_PLACEHOLDER
